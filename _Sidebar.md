@@ -4,4 +4,5 @@
 ## 파랭이에 대하여
 [링크](https://www.bfy.kr/bluebot/)
 
-![BFY](https://www.bfy.kr/files/2020/08/BFY_LOGO.png)
+### Developed by BFY 
+![BFY](https://www.bfy.kr/files/2020/08/cropped-BFY_LOGO-1.png)
