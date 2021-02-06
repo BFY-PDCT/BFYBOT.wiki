@@ -24,7 +24,7 @@ BFY봇은 스스로 운영하기 쉽도록 제작된 봇입니다. 아래 단계
 
 2.[여기](https://github.com/BFY-PDCT/BFYBOT/releases)에서 최신 버전의 소스 코드를 원하는 폴더에 다운로드를 받고, 압축을 풀어주세요. `wget (파일링크)`를 사용하면 다운로드가 가능합니다.
 
-3.(압축을 푼 경로)\bot\cmds\config.py 파일을 텍스트 에디터 등으로 열어 Owner Setting을 편집합니다. [여기](https://github.com/BFY-PDCT/BFYBOT/wiki/Editing-config.py)를 참고해주세요.
+3.(압축을 푼 경로)/bot/cmds/config.py 파일을 텍스트 에디터 등으로 열어 Owner Setting을 편집합니다. [여기](https://github.com/BFY-PDCT/BFYBOT/wiki/Editing-config.py)를 참고해주세요.
 
 4.`sudo pip install -r (압축을 푼 경로)\requirements.txt`를 입력해주세요. (만약 /usr/hello/hi에 압축을 풀었다면 `pip install -r /usr/hello/hi/requirements.txt`와 같이 입력하면 됩니다.)
 
