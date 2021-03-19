@@ -31,3 +31,33 @@ BFY봇은 스스로 운영하기 쉽도록 제작된 봇입니다. 아래 단계
 5.`sudo python3 (압축을 푼 경로)/bot/bot.py`를 입력하면 실행됩니다.
 
 ## EN
+
+BFY bot is a bot designed to be easy to operate by itself. You can easily operate BFYbot by following the steps below.
+
+### window
+
+1. Install Python and add the environment variable PATH. (Python 3.9 crashes, so **please install Python 3.8 as much as possible.**) (There is a lot of related information on the Internet, so that I will skip it here.)
+
+2. Download the latest version of the source code from [here](https://github.com/BFY-PDCT/BFYBOT/releases) to a folder of your choice and extract it.
+
+3. Open the (unpacked path)\bot\cmds\config.py file with a text editor, etc., and edit the Owner Setting. Please refer to [here](https://github.com/BFY-PDCT/BFYBOT/wiki/Editing-config.py).
+
+4. Run Windows Powershell by pressing Windows+X.
+
+5. Enter `py -3 -m pip install -r (unpacked path)\requirements.txt`. (If you unzipped it to C:\hello, you could enter `py -3 -m pip install -r C:\hello\requirements.txt`.)
+
+6. Enter `py -3 (unpacked path)\bot\bot.py` to run.
+
+### Linux
+
+*It is recommended to use tmux, etc., to keep the bot running.
+
+1. Install Python. (Python 3.9 crashes, so **please install Python 3.8 as much as possible.**) (There is a lot of related information on the Internet, so that I will skip it here.)
+
+2. Download the latest version of the source code from [here](https://github.com/BFY-PDCT/BFYBOT/releases) to a folder of your choice and extract it. If you use `wget (file link)`, you can download it.
+
+3. Open the (unpacked path)/bot/cmds/config.py file with a text editor, etc., and edit the Owner Setting. Please refer to [here](https://github.com/BFY-PDCT/BFYBOT/wiki/Editing-config.py).
+
+4. Enter `sudo pip install -r (unpacked path)/requirements.txt`. (If you unzipped it to /usr/hello/hi, you can enter `pip install -r /usr/hello/hi/requirements.txt`.)
+
+5. Enter `sudo python3 (unpacked path)/bot/bot.py` to run.
