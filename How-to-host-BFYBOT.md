@@ -26,9 +26,9 @@ BFY봇은 스스로 운영하기 쉽도록 제작된 봇입니다. 아래 단계
 
 3.(압축을 푼 경로)/bot/cmds/config.py 파일을 텍스트 에디터 등으로 열어 Owner Setting을 편집합니다. [여기](https://github.com/BFY-PDCT/BFYBOT/wiki/Editing-config.py)를 참고해주세요.
 
-4.`sudo pip install -r (압축을 푼 경로)/requirements.txt`를 입력해주세요. (만약 /usr/hello/hi에 압축을 풀었다면 `pip install -r /usr/hello/hi/requirements.txt`와 같이 입력하면 됩니다.)
+4.`(sudo) pip install -r (압축을 푼 경로)/requirements.txt`를 입력해주세요. (만약 /usr/hello/hi에 압축을 풀었다면 `(sudo) pip install -r /usr/hello/hi/requirements.txt`와 같이 입력하면 됩니다.)
 
-5.`sudo python3 (압축을 푼 경로)/bot/bot.py`를 입력하면 실행됩니다.
+5.`(sudo) python3 (압축을 푼 경로)/bot/bot.py`를 입력하면 실행됩니다.
 
 ## EN
 
@@ -58,6 +58,6 @@ BFY bot is a bot designed to be easy to operate by itself. You can easily operat
 
 3. Open the (unpacked path)/bot/cmds/config.py file with a text editor, etc., and edit the Owner Setting. Please refer to [here](https://github.com/BFY-PDCT/BFYBOT/wiki/Editing-config.py).
 
-4. Enter `sudo pip install -r (unpacked path)/requirements.txt`. (If you unzipped it to /usr/hello/hi, you can enter `pip install -r /usr/hello/hi/requirements.txt`.)
+4. Enter `(sudo) pip install -r (unpacked path)/requirements.txt`. (If you unzipped it to /usr/hello/hi, you can enter `(sudo) pip install -r /usr/hello/hi/requirements.txt`.)
 
-5. Enter `sudo python3 (unpacked path)/bot/bot.py` to run.
+5. Enter `(sudo) python3 (unpacked path)/bot/bot.py` to run.
