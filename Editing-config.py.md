@@ -4,17 +4,30 @@ BFYBOT에서 정상적인 작동을 위해서는 config.py 파일에서 Owner Se
 
 해당 부분은 다음과 같이 이루어져 있습니다:
 ```
+# owner - owner IDs as list / 소유자(슈퍼오너)의 ID를 리스트로 모두 입력해주세요.
+# token - bot token / 봇 토큰
+# invlink - invite link / 초대 링크
+# vernum - version info / 버전 정보
+# prefix - prefix / 프리픽스
+# botname - bot's name / 봇 이름
+# hasmusic - whether there is a music function / 음악 기능을 추가로 제공하는지
+# botcolor - bot color / 봇의 색상
+# musicstr - notice about music function
+# helpmusicstr - help command of music function
+# For detailed guide, see https://github.com/BFY-PDCT/BFYBOT/wiki/Editing-config.py
+
 # Owner Setting
-owner = [0]  # owner IDs as list / 소유자(슈퍼오너)의 ID를 리스트로 모두 입력해주세요.
-token = ""  # bot token / 봇 토큰
-invlink = ""  # invite link / 초대 링크
-vernum = "v1.3.1"  # version info / 버전 정보
-prefix = ""  # prefix / 프리픽스
-botname = ""  # bot's name / 봇 이름
-hasmusic = False  # whether there is a music function / 음악 기능을 추가로 제공하는지
-botcolor = 0x008EFE  # bot color / 봇의 색상
-musicstr = "음악 기능은 외부 프로그램을 통해 제공됩니다."  # notice about music function
-helpmusicstr = "#help를 입력해주세요."  # help command of music function
+owner = [0]
+token = ""
+invlink = ""
+vernum = "v1.5.0"
+prefix = [""]
+botname = ""
+hasmusic = False
+report = False
+botcolor = 0x008EFE
+musicstr = "음악 기능은 외부 프로그램을 통해 제공됩니다."
+helpmusicstr = "#help를 입력해주세요."
 # End
 ```
 
@@ -31,6 +44,8 @@ prefix는 봇을 부를 때 쓸 단어입니다. '파랭아'로 설정시 봇을
 botname은 봇의 이름이며, 몇몇 명령어에서 봇이 자신을 부를때 쓸 호칭을 설정할 수 있습니다. 양쪽을 큰따옴표로 묶어 입력해주세요.
 
 hasmusic은 음악 기능을 추가로 제공하는지 여부입니다. 같은 봇에서 음악 기능도 동시에 사용한다면 유용하게 사용하실 수 있습니다. True 혹은 False로 입력해주세요.
+
+report에 대한 설명은 추후 추가될 예정입니다.
 
 botcolor은 봇이 사용할 색상입니다. 0x??????형식의 hex color code를 입력하시면 됩니다. 기본값은 파랑색입니다.
 
